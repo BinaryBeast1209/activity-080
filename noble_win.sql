@@ -1,0 +1,3 @@
+CREATE TABLE noble_win (id INT PRIMARY KEY, name VARCHAR(255), subject VARCHAR(255), year INT);
+INSERT INTO noble_win (id, name, subject, year) VALUES (1, 'John Smith', 'Physics', 2020), (2, 'Jane Doe', 'Chemistry', 2019), (3, 'Bob Johnson', 'Medicine', 2021), (4, 'Alice Brown', 'Physics', 2018), (5, 'Mike Davis', 'Literature', 2022);
+SELECT * FROM noble_win WHERE subject NOT LIKE 'P%' ORDER BY year DESC, name ASC;
